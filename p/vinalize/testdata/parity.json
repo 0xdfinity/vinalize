@@ -1,0 +1,81 @@
+{
+  "odds": [
+    {
+      "name": "empty",
+      "yesPool": 0,
+      "noPool": 0,
+      "yesBps": 5000,
+      "noBps": 5000
+    },
+    {
+      "name": "balanced",
+      "yesPool": 50,
+      "noPool": 50,
+      "yesBps": 5000,
+      "noBps": 5000
+    },
+    {
+      "name": "yes only",
+      "yesPool": 100,
+      "noPool": 0,
+      "yesBps": 10000,
+      "noBps": 0
+    },
+    {
+      "name": "no only",
+      "yesPool": 0,
+      "noPool": 100,
+      "yesBps": 0,
+      "noBps": 10000
+    },
+    {
+      "name": "two thirds",
+      "yesPool": 200,
+      "noPool": 100,
+      "yesBps": 6667,
+      "noBps": 3333
+    }
+  ],
+  "payouts": [
+    {
+      "name": "zero stake",
+      "stake": 0,
+      "winningPool": 0,
+      "totalPool": 0,
+      "feeBps": 0,
+      "payout": 0
+    },
+    {
+      "name": "stake returned",
+      "stake": 10,
+      "winningPool": 10,
+      "totalPool": 10,
+      "feeBps": 0,
+      "payout": 10
+    },
+    {
+      "name": "two for one",
+      "stake": 10,
+      "winningPool": 50,
+      "totalPool": 100,
+      "feeBps": 0,
+      "payout": 20
+    },
+    {
+      "name": "round down",
+      "stake": 1,
+      "winningPool": 3,
+      "totalPool": 10,
+      "feeBps": 0,
+      "payout": 3
+    },
+    {
+      "name": "two percent fee",
+      "stake": 10,
+      "winningPool": 50,
+      "totalPool": 100,
+      "feeBps": 200,
+      "payout": 19
+    }
+  ]
+}

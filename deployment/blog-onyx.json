@@ -1,0 +1,25 @@
+{
+  "network": "onyx-1",
+  "rpcUrl": "https://rpc.onyx.testnets.gno.land:443",
+  "deployerAddress": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+  "packagePath": "gno.land/p/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/blog",
+  "realmPath": "gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/blog",
+  "gnowebUrl": "https://gnoweb.onyx.testnets.gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/blog",
+  "deploymentTransactions": [
+    {
+      "step": "blog-package",
+      "path": "gno.land/p/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/blog",
+      "hash": "inrYSxIA9y8ib6G3mR2GNGD/PlYOQtw0mDrR8xbuELw=",
+      "height": "1712866",
+      "gasUsed": "24382131"
+    },
+    {
+      "step": "blog-realm",
+      "path": "gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/blog",
+      "hash": "D45M/sLlbDHhH9srIc7CNc5Wcc46oio2InyZavpvRWw=",
+      "height": "1712878",
+      "gasUsed": "62370959"
+    }
+  ],
+  "liveVerification": "GetPostsJSON(10,0) returns {\"posts\":[]}; Render(\"\") returns the index markdown; a missing post renders the not-found page"
+}

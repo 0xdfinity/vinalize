@@ -1,0 +1,4 @@
+# scripts/verify-deployment.mjs compares every published .gno file byte for byte
+# against the working tree, so a checkout that rewrites line endings fails the
+# release proof. Chain sources are LF on every platform.
+*.gno text eol=lf

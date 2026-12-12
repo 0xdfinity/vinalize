@@ -1,0 +1,1644 @@
+{
+  "network": "onyx-1",
+  "rpcUrl": "https://rpc.onyx.testnets.gno.land:443",
+  "toolchain": "v1.8.0",
+  "deployerAddress": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+  "packagePath": "gno.land/p/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/vinalize",
+  "realmPath": "gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/vinalize",
+  "feedPath": "gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/feed",
+  "hostPath": "gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/vinalize_host",
+  "resolverCounterPath": "gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/resolver_counter",
+  "legacyCounterPath": "gno.land/r/g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t/verdict_counter",
+  "gnowebUrl": "https://gnoweb.onyx.testnets.gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/vinalize",
+  "explorerUrl": "https://gnoscan.io",
+  "deploymentTransactions": [
+    {
+      "step": "package",
+      "path": "gno.land/p/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/vinalize",
+      "hash": "jz/ZEJa/OKOv9sL5qypFgGJWMF2s3uCL66qefHkSJfk=",
+      "height": "1591404",
+      "send": "",
+      "maxDeposit": "10000000ugnot",
+      "gasWanted": "13000000",
+      "gasUsed": "11236238"
+    },
+    {
+      "step": "feed",
+      "path": "gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/feed",
+      "hash": "agg+l8Zhase4DTRgYK5Mt1MZHpObZKnFBMRPkb6Rf/4=",
+      "height": "1591408",
+      "send": "",
+      "maxDeposit": "10000000ugnot",
+      "gasWanted": "46000000",
+      "gasUsed": "41057332"
+    },
+    {
+      "step": "realm",
+      "path": "gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/vinalize",
+      "hash": "/mtkne5R+0kDNEVaIdFPwGmWsn2nPzxpX6GTctRajcM=",
+      "height": "1592606",
+      "send": "",
+      "maxDeposit": "10000000ugnot",
+      "gasWanted": "200000000",
+      "gasUsed": "189708064"
+    },
+    {
+      "step": "host",
+      "path": "gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/vinalize_host",
+      "hash": "8mAgTFQNfGJoqcK7r2GvBpFu/ATqfpNbZscImfKy7nY=",
+      "height": "1592610",
+      "send": "",
+      "maxDeposit": "10000000ugnot",
+      "gasWanted": "8000000",
+      "gasUsed": "6807136"
+    },
+    {
+      "step": "resolverCounter",
+      "path": "gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/resolver_counter",
+      "hash": "LxA5pH+OyiRtxZKVFz8EyrCj5zRm9J3mY++f3knT9MM=",
+      "height": "1592631",
+      "send": "",
+      "maxDeposit": "10000000ugnot",
+      "gasWanted": "10500000",
+      "gasUsed": "8932874"
+    }
+  ],
+  "lifecycleTransactions": [
+    {
+      "action": "Seed wrapped GNOT",
+      "hash": "0dqDisnNgeJpeNoNB0uK6Vn+8kif3koaROxzCvqkYvA=",
+      "height": "1629569",
+      "send": "",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "func": "Deposit",
+        "pkgPath": "gno.land/r/gnoland/wugnot",
+        "args": [],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Create market 1 (balance)",
+      "hash": "rWjxb0KXO1d2YtMsz/ujq86w4xqWgZJGQ8w3R7jAqFs=",
+      "height": "1629572",
+      "send": "",
+      "marketId": "1",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "1",
+        "func": "CreateMarket",
+        "args": [
+          "Will the deployer hold at least one GNOT at settlement?",
+          "1630167",
+          "balance",
+          "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+          "1"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Create market 2 (wrapped_balance)",
+      "hash": "em6i9znP3u5Mg5MUg5uNxL0rzOLGnshaBENmNfV6OvA=",
+      "height": "1629575",
+      "send": "",
+      "marketId": "2",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "2",
+        "func": "CreateMarket",
+        "args": [
+          "Will the deployer hold at least one wrapped GNOT at settlement?",
+          "1630167",
+          "wrapped_balance",
+          "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+          "1"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Create market 3 (supply)",
+      "hash": "d06xbv61o75tWKeHoEDfOsQA9EDrxoiYK50RbTm7nXQ=",
+      "height": "1629580",
+      "send": "",
+      "marketId": "3",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "3",
+        "func": "CreateMarket",
+        "args": [
+          "Will total GNOT supply be at least one GNOT at settlement?",
+          "1630167",
+          "supply",
+          "",
+          "1"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Create market 4 (wrapped_supply)",
+      "hash": "BAcamfuPcIsqA611iaoj6krxUJ866xxTVjVJcizahhQ=",
+      "height": "1629586",
+      "send": "",
+      "marketId": "4",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "4",
+        "func": "CreateMarket",
+        "args": [
+          "Will total wrapped GNOT supply be at least one wrapped GNOT at settlement?",
+          "1630167",
+          "wrapped_supply",
+          "",
+          "1"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Create market 5 (balance)",
+      "hash": "uaoOn4z4u5TM+wfNvKm4+s5zoiIAbnC1HNRs3TIcOsw=",
+      "height": "1629588",
+      "send": "",
+      "marketId": "5",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "5",
+        "func": "CreateMarket",
+        "args": [
+          "Will the deployer hold at least 9223372036854775807 base units of GNOT at settlement?",
+          "1630167",
+          "balance",
+          "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+          "9223372036854775807"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Create market 6 (gov_passes)",
+      "hash": "6oLL/gs5yLPfas3KkqcqcRaDcaavyd5V5jB2jNJ4bp8=",
+      "height": "1629593",
+      "send": "",
+      "marketId": "6",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "6",
+        "func": "CreateMarket",
+        "args": [
+          "Will GovDAO proposal #4 show as accepted at settlement?",
+          "1630167",
+          "gov_passes",
+          "4",
+          "0"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Create market 7 (gov_denied)",
+      "hash": "zUjB26dUn4V2B41RYBz+q3IxKdho7C5WTllFiFc4X1c=",
+      "height": "1629597",
+      "send": "",
+      "marketId": "7",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "7",
+        "func": "CreateMarket",
+        "args": [
+          "Will GovDAO proposal #4 show as denied at settlement?",
+          "1630167",
+          "gov_denied",
+          "4",
+          "0"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Create market 8 (valset_count)",
+      "hash": "fx5tUJt0kxMfbl5W1gfwlYs7IpX3px89xiRhoacUq7U=",
+      "height": "1629600",
+      "send": "",
+      "marketId": "8",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "8",
+        "func": "CreateMarket",
+        "args": [
+          "Will the chain have at least one active validator at settlement?",
+          "1630167",
+          "valset_count",
+          "",
+          "1"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Create market 9 (valset_count)",
+      "hash": "7X2kdiTgVyJCJL5Yv+9VFPEbV/Zjt+vftmp8vEaa4WQ=",
+      "height": "1629604",
+      "send": "",
+      "marketId": "9",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "9",
+        "func": "CreateMarket",
+        "args": [
+          "Will the chain have at least 1000 active validators at settlement?",
+          "1630167",
+          "valset_count",
+          "",
+          "1000"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Create market 10 (price_above)",
+      "hash": "Axo7d7fOOUfQXAUb1EhdR9S8wvC4O2iejls+RIyEeew=",
+      "height": "1629607",
+      "send": "",
+      "marketId": "10",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "10",
+        "func": "CreateMarket",
+        "args": [
+          "Will the feed price of BTC be at least 3500000 scaled units at settlement?",
+          "1630167",
+          "price_above",
+          "BTC",
+          "3500000"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Create market 11 (match_win)",
+      "hash": "f8d/ZKaEf2rqYP/eR8PVKf4mpOjvubWM29I/O8nGYgw=",
+      "height": "1629610",
+      "send": "",
+      "marketId": "11",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "11",
+        "func": "CreateMarket",
+        "args": [
+          "Will the feed show epl-tot-ful-2026-12-03:draw as the match outcome at settlement?",
+          "1630167",
+          "match_win",
+          "epl-tot-ful-2026-12-03:draw",
+          "0"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Create market 12 (external_report)",
+      "hash": "p9A1jxtlDXgqkAZfwOnh/WXuzACGmZE91UDt/fkg6g4=",
+      "height": "1629613",
+      "send": "",
+      "marketId": "12",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "12",
+        "func": "CreateMarket",
+        "args": [
+          "Will the watched counter reach the trigger threshold before settlement?",
+          "1630167",
+          "external_report",
+          "gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/resolver_counter",
+          "0"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Bet YES market 1",
+      "hash": "68QnjmxmAIJxBCaLVaEewcxUV4DCmVCUtMuQhdPtxxc=",
+      "height": "1629616",
+      "send": "",
+      "marketId": "1",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "1",
+        "func": "Bet",
+        "args": [
+          "1",
+          "true"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet NO market 1",
+      "hash": "CId8typ3RemrKwRlBKE6cMcqsYhLwQP4djl0s9k8Agk=",
+      "height": "1629621",
+      "send": "",
+      "marketId": "1",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "1",
+        "func": "Bet",
+        "args": [
+          "1",
+          "false"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet YES market 2",
+      "hash": "x2dV3aXghsmL6p4RAI+5JAst3KuDu41S/NDO+dFGsGA=",
+      "height": "1629627",
+      "send": "",
+      "marketId": "2",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "2",
+        "func": "Bet",
+        "args": [
+          "2",
+          "true"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet NO market 2",
+      "hash": "8c0M9XFtJ+NxO41XaJMsDHWuY8Kbbdt82ZtlJVc90Hw=",
+      "height": "1629630",
+      "send": "",
+      "marketId": "2",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "2",
+        "func": "Bet",
+        "args": [
+          "2",
+          "false"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet YES market 3",
+      "hash": "C6VcXCh5a1PJjOjekf9+pccnkKHU7Bqb8BmtymoKhQ0=",
+      "height": "1629634",
+      "send": "",
+      "marketId": "3",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "3",
+        "func": "Bet",
+        "args": [
+          "3",
+          "true"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet NO market 3",
+      "hash": "qPLV1/jlUS4qD92hlE5j1XZx3XY1j73dRYO5j+Qg9zE=",
+      "height": "1629638",
+      "send": "",
+      "marketId": "3",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "3",
+        "func": "Bet",
+        "args": [
+          "3",
+          "false"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet YES market 4",
+      "hash": "1TuDOYOFEBwveoMGJJnnLsRNsoG/CN0f30B7r8KBwfU=",
+      "height": "1629643",
+      "send": "",
+      "marketId": "4",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "4",
+        "func": "Bet",
+        "args": [
+          "4",
+          "true"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet NO market 4",
+      "hash": "cF8jKZF027tSw5vWIpGtfSuZWjbh8Ek6FAyYUqa4wHw=",
+      "height": "1629647",
+      "send": "",
+      "marketId": "4",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "4",
+        "func": "Bet",
+        "args": [
+          "4",
+          "false"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet YES market 5",
+      "hash": "TWdv3K/SVnE1MymDBNhsuZD1BdI+/PTxbReGQA+OQUU=",
+      "height": "1629652",
+      "send": "",
+      "marketId": "5",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "5",
+        "func": "Bet",
+        "args": [
+          "5",
+          "true"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet YES market 6",
+      "hash": "ADouV4yihAuhamzryKfUUal2I00WIUsG1xxDDB0lvb4=",
+      "height": "1629655",
+      "send": "",
+      "marketId": "6",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "6",
+        "func": "Bet",
+        "args": [
+          "6",
+          "true"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet NO market 6",
+      "hash": "SveJtYgMGCKdAAGM1ZA/NBXQa/q0hHQNKZMzSihqEkw=",
+      "height": "1629659",
+      "send": "",
+      "marketId": "6",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "6",
+        "func": "Bet",
+        "args": [
+          "6",
+          "false"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet YES market 7",
+      "hash": "k47aXS6wB3mLxSFw5epbUNn44eJ8r1IdPtsyj0PBHAA=",
+      "height": "1629662",
+      "send": "",
+      "marketId": "7",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "7",
+        "func": "Bet",
+        "args": [
+          "7",
+          "true"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet NO market 7",
+      "hash": "DL2DdnOMtlryDUTiFfQEcCJkDE/OvpNekD7P2yLCky4=",
+      "height": "1629665",
+      "send": "",
+      "marketId": "7",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "7",
+        "func": "Bet",
+        "args": [
+          "7",
+          "false"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet YES market 8",
+      "hash": "5Yzw4i+ap8GpRDoeQ0EdTB32cIYPKLdBSTfuB7jjhC8=",
+      "height": "1629672",
+      "send": "",
+      "marketId": "8",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "8",
+        "func": "Bet",
+        "args": [
+          "8",
+          "true"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet NO market 8",
+      "hash": "CwHi0NHEzN1Z9EKg5z6rH6ybCjZAyb93VwobNpkJLVo=",
+      "height": "1629676",
+      "send": "",
+      "marketId": "8",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "8",
+        "func": "Bet",
+        "args": [
+          "8",
+          "false"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet YES market 9",
+      "hash": "/mgtSA6dF9fK3yTpY8lGUhWQjhuTSRwzXZ/mSrxp6z8=",
+      "height": "1629680",
+      "send": "",
+      "marketId": "9",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "9",
+        "func": "Bet",
+        "args": [
+          "9",
+          "true"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet NO market 9",
+      "hash": "ni/798vGYMDhIpbMSvZCC3vvUpDeKZeH/r3WHMl1dFY=",
+      "height": "1629683",
+      "send": "",
+      "marketId": "9",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "9",
+        "func": "Bet",
+        "args": [
+          "9",
+          "false"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet YES market 10",
+      "hash": "0CWtywvhAPZ2a1M2uMo1R2x2cIUiW09rMa4ns9BZtE8=",
+      "height": "1629686",
+      "send": "",
+      "marketId": "10",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "10",
+        "func": "Bet",
+        "args": [
+          "10",
+          "true"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet NO market 10",
+      "hash": "KG/hR15SJKBReOxeWxPWzobaJJsqn4PFRXTqe2hRmQk=",
+      "height": "1629689",
+      "send": "",
+      "marketId": "10",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "10",
+        "func": "Bet",
+        "args": [
+          "10",
+          "false"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet YES market 11",
+      "hash": "zBIjmGYTwanF8syPZwB2wR5KxQzCOg+HsJb9nHtb5gA=",
+      "height": "1629692",
+      "send": "",
+      "marketId": "11",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "11",
+        "func": "Bet",
+        "args": [
+          "11",
+          "true"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet NO market 11",
+      "hash": "hZAH6VEiM6PPzYCz4Ci10VSiMvalOuBaYNVNhgwOQj4=",
+      "height": "1629694",
+      "send": "",
+      "marketId": "11",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "11",
+        "func": "Bet",
+        "args": [
+          "11",
+          "false"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet YES market 12",
+      "hash": "ATcaONviy+YOxbvajSjeDjkcgFHGOO1X7SoHIzJFyV4=",
+      "height": "1629697",
+      "send": "",
+      "marketId": "12",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "12",
+        "func": "Bet",
+        "args": [
+          "12",
+          "true"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Bet NO market 12",
+      "hash": "dlLAXAgmwY9bu6EUX4VoQW1teHse2K+/Krw9+WQ+zhc=",
+      "height": "1629700",
+      "send": "",
+      "marketId": "12",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "12",
+        "func": "Bet",
+        "args": [
+          "12",
+          "false"
+        ],
+        "send": "1000000ugnot"
+      }
+    },
+    {
+      "action": "Settle market 1 (balance)",
+      "hash": "diVigQPd1U745sizEtyT43S9zfiWSbJtG7y51U3GIew=",
+      "height": "1630169",
+      "send": "",
+      "marketId": "1",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "1",
+        "func": "Settle",
+        "args": [
+          "1"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Claim market 1 (balance)",
+      "hash": "Is5O6awfZea8v2Cqt3zdTbswYl8xjm7ojwdDKU4guhk=",
+      "height": "1630172",
+      "send": "",
+      "marketId": "1",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "1",
+        "func": "Claim",
+        "args": [
+          "1"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Settle market 2 (wrapped_balance)",
+      "hash": "gle2GKEo6G9RbkEVN2RTPN4/CY0G83w7ZehK+yhHcMc=",
+      "height": "1630175",
+      "send": "",
+      "marketId": "2",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "2",
+        "func": "Settle",
+        "args": [
+          "2"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Claim market 2 (wrapped_balance)",
+      "hash": "oqHeuFf0QlsJz2RS8dSQS6gQpzJv/1PD6yq6eZ9ieY4=",
+      "height": "1630354",
+      "send": "",
+      "marketId": "2",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "2",
+        "func": "Claim",
+        "args": [
+          "2"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Settle market 3 (supply)",
+      "hash": "E0MpgDNeyHAh2Zm2DUDyGdTp4sYzBiFP+EI/7VWHuB0=",
+      "height": "1630356",
+      "send": "",
+      "marketId": "3",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "3",
+        "func": "Settle",
+        "args": [
+          "3"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Claim market 3 (supply)",
+      "hash": "rJTvHKQLInJ5Db/jD6UCB3cHRBOql4kDSXWXIR2qKv8=",
+      "height": "1630358",
+      "send": "",
+      "marketId": "3",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "3",
+        "func": "Claim",
+        "args": [
+          "3"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Settle market 4 (wrapped_supply)",
+      "hash": "qiMsavjDg9DbOlWmN+y6RAjpWN+0raH643CPDcbNxn0=",
+      "height": "1630360",
+      "send": "",
+      "marketId": "4",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "4",
+        "func": "Settle",
+        "args": [
+          "4"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Claim market 4 (wrapped_supply)",
+      "hash": "Ml+6WhRHlvD1DoT3q9qg0yIJI5h8jGlBZb/M9fM+5OI=",
+      "height": "1630362",
+      "send": "",
+      "marketId": "4",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "4",
+        "func": "Claim",
+        "args": [
+          "4"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Settle market 5 (balance)",
+      "hash": "UKaMjUYOgMWGms1thTUkwZixKv7PDcHBgZ+neSSrLXA=",
+      "height": "1630364",
+      "send": "",
+      "marketId": "5",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "5",
+        "func": "Settle",
+        "args": [
+          "5"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Claim market 5 (balance)",
+      "hash": "yBnCOB+AffMCgvqIR2iBYEzMdNOooJEoyyt0K2HKS4Y=",
+      "height": "1630366",
+      "send": "",
+      "marketId": "5",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "5",
+        "func": "Claim",
+        "args": [
+          "5"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Settle market 6 (gov_passes)",
+      "hash": "TUnrdESuuDvbUTLVvKPgoJkzpAotvlfxdwOnmQ2IHnQ=",
+      "height": "1630401",
+      "send": "",
+      "marketId": "6",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "6",
+        "func": "Settle",
+        "args": [
+          "6"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Claim market 6 (gov_passes)",
+      "hash": "HVOt0jblFVb30RQCFEDdene3NJxGRK3y2L+Bsg8tdDQ=",
+      "height": "1630403",
+      "send": "",
+      "marketId": "6",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "6",
+        "func": "Claim",
+        "args": [
+          "6"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Settle market 7 (gov_denied)",
+      "hash": "VvwwEHnJoEnnBoVsmQN+XwUDDYXtYWPmdvLhgTKHv1E=",
+      "height": "1630405",
+      "send": "",
+      "marketId": "7",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "7",
+        "func": "Settle",
+        "args": [
+          "7"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Claim market 7 (gov_denied)",
+      "hash": "RobD/mFrB9Jj9kmORlz63IUAYD6XQ0U9Rao7tAU/YWA=",
+      "height": "1630454",
+      "send": "",
+      "marketId": "7",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "7",
+        "func": "Claim",
+        "args": [
+          "7"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Settle market 8 (valset_count)",
+      "hash": "iPOMpQ+dZ5X3Eu8Qxe5VpkumGl8MYEQxM0ldCQSu4gU=",
+      "height": "1630456",
+      "send": "",
+      "marketId": "8",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "8",
+        "func": "Settle",
+        "args": [
+          "8"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Claim market 8 (valset_count)",
+      "hash": "/YrS2JmDRiFRdOeAmLu096CTt2p6WQL0uDoTuNzeKBQ=",
+      "height": "1630458",
+      "send": "",
+      "marketId": "8",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "8",
+        "func": "Claim",
+        "args": [
+          "8"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Settle market 9 (valset_count)",
+      "hash": "UH0hOC+CnwXhMjO4PJpd0pj+4nuyXcGvf+h4AUNbtmA=",
+      "height": "1630460",
+      "send": "",
+      "marketId": "9",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "9",
+        "func": "Settle",
+        "args": [
+          "9"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Claim market 9 (valset_count)",
+      "hash": "SogKyHwAokha2d2Pcfgwi7JhIlKjpLq7BUQizg+7lOo=",
+      "height": "1630464",
+      "send": "",
+      "marketId": "9",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "9",
+        "func": "Claim",
+        "args": [
+          "9"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Settle market 10 (price_above)",
+      "hash": "dx5FbGbJ0ZIpYz4xYfOBCbf6D6wLwz4CUTcdH5vQ/lE=",
+      "height": "1630467",
+      "send": "",
+      "marketId": "10",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "10",
+        "func": "Settle",
+        "args": [
+          "10"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Claim market 10 (price_above)",
+      "hash": "3TBimhwPtLjudgqpCFrKvDaq91EhZWvKMBiELaSczic=",
+      "height": "1630470",
+      "send": "",
+      "marketId": "10",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "10",
+        "func": "Claim",
+        "args": [
+          "10"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Settle market 11 (match_win)",
+      "hash": "uqNU/VNdFjclMO70N+YOUeT7v5eFJ3U0ttOnjCliqhQ=",
+      "height": "1630472",
+      "send": "",
+      "marketId": "11",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "11",
+        "func": "Settle",
+        "args": [
+          "11"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Claim market 11 (match_win)",
+      "hash": "0xMnAfukizQLdxzaebgE0DwnC88YN9ZjAFtVs3hhhJk=",
+      "height": "1630475",
+      "send": "",
+      "marketId": "11",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "11",
+        "func": "Claim",
+        "args": [
+          "11"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Increment watched counter",
+      "hash": "1B7M/uTYxupzj6lDswM3a6X/nTF3x3cCTnMZqkNFjN4=",
+      "height": "1630478",
+      "send": "",
+      "marketId": "12",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "12",
+        "func": "Increment",
+        "pkgPath": "gno.land/r/g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t/verdict_counter",
+        "args": [],
+        "send": ""
+      }
+    },
+    {
+      "action": "Trigger resolver market 12",
+      "hash": "lezu3WlqfEV8c6/0wx8j851/nMduZNKOKZESfQaINEg=",
+      "height": "1630481",
+      "send": "",
+      "marketId": "12",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "12",
+        "func": "Trigger",
+        "pkgPath": "gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/resolver_counter",
+        "args": [
+          "12",
+          "1"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Settle market 12 (external_report)",
+      "hash": "QD5wHxC9VVHSfnpbwahOt4jQW7naNF9wSM5Uytypnmg=",
+      "height": "1630483",
+      "send": "",
+      "marketId": "12",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "12",
+        "func": "Settle",
+        "args": [
+          "12"
+        ],
+        "send": ""
+      }
+    },
+    {
+      "action": "Claim market 12 (external_report)",
+      "hash": "RM2CAaiRmwOqacCGxcW7mMQCDUuQ/p+WqGRg09aATRQ=",
+      "height": "1630485",
+      "send": "",
+      "marketId": "12",
+      "call": {
+        "caller": "g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc",
+        "marketId": "12",
+        "func": "Claim",
+        "args": [
+          "12"
+        ],
+        "send": ""
+      }
+    }
+  ],
+  "lifecycleStatus": "62 transactions settled the 12-market lifecycle across 10 resolver kinds",
+  "supersededTransactions": [
+    {
+      "path": "gno.land/p/g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t/verdict2",
+      "hash": "U/IYKdRccjb2Ft+lpAQCH4vpLQJnnoiRCVRpcC8h93Q=",
+      "height": "1489442",
+      "send": "",
+      "maxDeposit": "10000000ugnot",
+      "gasUsed": "11237251",
+      "note": "superseded by the vinalize release under the new deployer"
+    },
+    {
+      "path": "gno.land/r/g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t/verdict6",
+      "hash": "vPph+M170mJjr9VkNWzQaxff7lccRVH+Jbv61xjtAnU=",
+      "height": "1569591",
+      "send": "",
+      "maxDeposit": "10000000ugnot",
+      "gasUsed": "146411233",
+      "note": "superseded by the vinalize release under the new deployer"
+    },
+    {
+      "path": "gno.land/p/g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t/verdict",
+      "hash": "B0sEBGWtnx/4Cp+2cV3oSx4HQvd6mJR2Uo/bOk3OZW4=",
+      "height": "1464297",
+      "note": "superseded by verdict2"
+    },
+    {
+      "path": "gno.land/r/g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t/verdict_counter",
+      "hash": "2uxIOK+YlBFikVexMIzlZ0Qxu7FGqoPIacTpvB5tG3c=",
+      "height": "1464307",
+      "note": "development counter realm, not part of the release"
+    },
+    {
+      "path": "gno.land/r/g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t/verdict",
+      "hash": "B80T32w0jFFT5hUoh78K24LIqwBYwSjH43KJ/303s7Y=",
+      "height": "1464334",
+      "note": "superseded by verdict2 because native links had a doubled path segment"
+    },
+    {
+      "path": "gno.land/r/g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t/verdict2",
+      "hash": "1o2VfuAPKM/bfVJiN9305hMPneYXMmkNVXJayPTV6Hg=",
+      "height": "1465282",
+      "note": "superseded by verdict3 because of JSON quoting in position and activity views"
+    },
+    {
+      "path": "gno.land/r/g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t/verdict3",
+      "hash": "WoxR6gQnXFjJDwHVbfPdTEkKyuRQeNq1Wovq3t/7L3c=",
+      "height": "1465673",
+      "note": "superseded by verdict4 because numeric IDs lacked a closing quote in position and activity views"
+    },
+    {
+      "path": "gno.land/r/g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t/verdict4",
+      "hash": "p7ezwnq4XYlzlTHwtyWYRTVT8snrhxJZ9RBjjiKGJXE=",
+      "height": "1465871",
+      "note": "superseded by verdict5, which carries the hardened resolver set and bounded queries"
+    },
+    {
+      "path": "gno.land/r/g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t/verdict5",
+      "hash": "lBRGrUSTyykcQPGdsIpueHpKWE/1AGmZ8kQOcaHj7s8=",
+      "height": "1489530",
+      "note": "superseded by verdict6 native resolver release"
+    },
+    {
+      "action": "CreateMarket",
+      "marketId": "1",
+      "hash": "vLRRcJ8hatIOO5BAGj3TOkapIlaAUTzh+KPMjc/8NFA=",
+      "height": "1489597",
+      "note": "superseded by verdict6 native resolver release"
+    },
+    {
+      "action": "Bet YES 1 GNOT",
+      "marketId": "1",
+      "hash": "8hEPNnqGlrp4PksXcWwKrbKiyv9OsB0G7Wlv96HFMPs=",
+      "height": "1489598",
+      "note": "superseded by verdict6 native resolver release"
+    },
+    {
+      "action": "Bet NO 1 GNOT",
+      "marketId": "1",
+      "hash": "DjXX7lg/2KVgTAYxcMge9pZ25jZUMbcH/5dud9K8Z9g=",
+      "height": "1489600",
+      "note": "superseded by verdict6 native resolver release"
+    },
+    {
+      "action": "Settle",
+      "marketId": "1",
+      "hash": "fSWu/ZYCXfHcYVWc5VSmDIENAcci4tXUOMx3dNDQEo8=",
+      "height": "1489657",
+      "note": "superseded by verdict6 native resolver release"
+    },
+    {
+      "action": "Claim",
+      "marketId": "1",
+      "hash": "4ecMbXNzJZ2MtqHG9jQQcF6vF+SnqFaSVM3qmGUBsig=",
+      "height": "1489658",
+      "note": "superseded by verdict6 native resolver release"
+    }
+  ],
+  "previousRelease": {
+    "deployerAddress": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+    "packagePath": "gno.land/p/g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t/verdict2",
+    "realmPath": "gno.land/r/g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t/verdict6",
+    "counterPath": "gno.land/r/g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t/verdict_counter",
+    "deploymentTransactions": [
+      {
+        "path": "gno.land/p/g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t/verdict2",
+        "hash": "U/IYKdRccjb2Ft+lpAQCH4vpLQJnnoiRCVRpcC8h93Q=",
+        "height": "1489442",
+        "send": "",
+        "maxDeposit": "10000000ugnot",
+        "gasUsed": "11237251"
+      },
+      {
+        "path": "gno.land/r/g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t/verdict6",
+        "hash": "vPph+M170mJjr9VkNWzQaxff7lccRVH+Jbv61xjtAnU=",
+        "height": "1569591",
+        "send": "",
+        "maxDeposit": "10000000ugnot",
+        "gasUsed": "146411233"
+      }
+    ],
+    "lifecycleTransactions": [
+      {
+        "action": "Deposit wrapped GNOT",
+        "hash": "gaZCIWgGWHtGkEA24VPj9TESViY0Ih+SPjt63EmIvX0=",
+        "height": "1569631",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Deposit",
+          "pkgPath": "gno.land/r/gnoland/wugnot",
+          "args": [],
+          "send": "1000000ugnot"
+        }
+      },
+      {
+        "action": "Create market 1 (balance)",
+        "hash": "OOKVn+/jjnvyqTe9lXpocXHvgRYFo4MFaiZyDCY/Oco=",
+        "height": "1569634",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "CreateMarket",
+          "args": [
+            "Will the deployer hold at least one GNOT at settlement?",
+            "1569748",
+            "balance",
+            "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+            "1"
+          ],
+          "send": ""
+        },
+        "marketId": "1"
+      },
+      {
+        "action": "Create market 2 (wrapped_balance)",
+        "hash": "v32H50EBLv6DEnul83zTtByGIqNEHeIebaUqNoI6KbY=",
+        "height": "1569638",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "CreateMarket",
+          "args": [
+            "Will the deployer hold at least one wrapped GNOT at settlement?",
+            "1569748",
+            "wrapped_balance",
+            "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+            "1"
+          ],
+          "send": ""
+        },
+        "marketId": "2"
+      },
+      {
+        "action": "Create market 3 (supply)",
+        "hash": "G8goGG97oB/WMUv7ki6Jbbh4Ar1oakiwp9EXPmxW8J4=",
+        "height": "1569641",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "CreateMarket",
+          "args": [
+            "Will total GNOT supply be at least one GNOT at settlement?",
+            "1569748",
+            "supply",
+            "",
+            "1"
+          ],
+          "send": ""
+        },
+        "marketId": "3"
+      },
+      {
+        "action": "Create market 4 (wrapped_supply)",
+        "hash": "U6dVIQJ2ZXggu0SuxTYfpF9lsZ4+J3D0F9cnm6JZS6c=",
+        "height": "1569644",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "CreateMarket",
+          "args": [
+            "Will total wrapped GNOT supply be at least one wrapped GNOT at settlement?",
+            "1569748",
+            "wrapped_supply",
+            "",
+            "1"
+          ],
+          "send": ""
+        },
+        "marketId": "4"
+      },
+      {
+        "action": "Create market 5 (balance)",
+        "hash": "2b58Vil5jp02XAcCi5o9OAU8lHnjo8J+2mkz8PsMHQY=",
+        "height": "1569647",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "CreateMarket",
+          "args": [
+            "Will the deployer hold at least 9223372036854775807 base units of GNOT at settlement?",
+            "1569748",
+            "balance",
+            "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+            "9223372036854775807"
+          ],
+          "send": ""
+        },
+        "marketId": "5"
+      },
+      {
+        "action": "Bet YES market 1",
+        "hash": "rz9GlI1xq9oh1ngzc5TGtabRQ8Bfu7HqUp8BD9X8hA8=",
+        "height": "1569650",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Bet",
+          "args": [
+            "1",
+            "true"
+          ],
+          "send": "1000000ugnot"
+        },
+        "marketId": "1"
+      },
+      {
+        "action": "Bet NO market 1",
+        "hash": "6Not0a7U/NwDl7E5SVtWqz6QCVPec9PLvQ9pH8Wxomc=",
+        "height": "1569654",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Bet",
+          "args": [
+            "1",
+            "false"
+          ],
+          "send": "1000000ugnot"
+        },
+        "marketId": "1"
+      },
+      {
+        "action": "Bet YES market 2",
+        "hash": "G6bQwGtC3zYeaN7+jjDGbBHzHVg+tnxbcSsmFRj3rOc=",
+        "height": "1569657",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Bet",
+          "args": [
+            "2",
+            "true"
+          ],
+          "send": "1000000ugnot"
+        },
+        "marketId": "2"
+      },
+      {
+        "action": "Bet NO market 2",
+        "hash": "ErPnZVW+nFYDWMYlHc5CVgGWQHzTwOVXcYUvll953bs=",
+        "height": "1569660",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Bet",
+          "args": [
+            "2",
+            "false"
+          ],
+          "send": "1000000ugnot"
+        },
+        "marketId": "2"
+      },
+      {
+        "action": "Bet YES market 3",
+        "hash": "TNelfFwfi/b14l+AnrTh4tcTYlV7TyYu57ZYYoI5MhY=",
+        "height": "1569663",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Bet",
+          "args": [
+            "3",
+            "true"
+          ],
+          "send": "1000000ugnot"
+        },
+        "marketId": "3"
+      },
+      {
+        "action": "Bet NO market 3",
+        "hash": "SjAbFzCYjazzmVy5cX8bEn452BBZ508LRcyfEF3fvDQ=",
+        "height": "1569666",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Bet",
+          "args": [
+            "3",
+            "false"
+          ],
+          "send": "1000000ugnot"
+        },
+        "marketId": "3"
+      },
+      {
+        "action": "Bet YES market 4",
+        "hash": "VUq2BEAluad+vJYj74sQjB5vFHz/QMLKVhoKFGN5Xx0=",
+        "height": "1569668",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Bet",
+          "args": [
+            "4",
+            "true"
+          ],
+          "send": "1000000ugnot"
+        },
+        "marketId": "4"
+      },
+      {
+        "action": "Bet NO market 4",
+        "hash": "rOJHfYKKWU7yqCGN2S760zZCwmwZgz5ztkseTfaUtL4=",
+        "height": "1569671",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Bet",
+          "args": [
+            "4",
+            "false"
+          ],
+          "send": "1000000ugnot"
+        },
+        "marketId": "4"
+      },
+      {
+        "action": "Bet YES market 5",
+        "hash": "zQhG1LIhH1ePYyQ6BzW2fZpASefld8eX9oCC9q7Kuiw=",
+        "height": "1569674",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Bet",
+          "args": [
+            "5",
+            "true"
+          ],
+          "send": "1000000ugnot"
+        },
+        "marketId": "5"
+      },
+      {
+        "action": "Settle market 1",
+        "hash": "gBquOJm20LgGxaZrLExwk/gDx3vNDofmpbvCVENNLIA=",
+        "height": "1569751",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Settle",
+          "args": [
+            "1"
+          ],
+          "send": ""
+        },
+        "marketId": "1"
+      },
+      {
+        "action": "Claim market 1",
+        "hash": "L/xLQ+spOSYk/IUXisgu+SDyZGVD7MRXdjDZmcAlB0c=",
+        "height": "1569755",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Claim",
+          "args": [
+            "1"
+          ],
+          "send": ""
+        },
+        "marketId": "1"
+      },
+      {
+        "action": "Settle market 2",
+        "hash": "amIWkVF2PsA1RweQFuP5jZfqEXNy8qWdB+o8TfIB0Xg=",
+        "height": "1569758",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Settle",
+          "args": [
+            "2"
+          ],
+          "send": ""
+        },
+        "marketId": "2"
+      },
+      {
+        "action": "Claim market 2",
+        "hash": "7v/I6l7AesgXyCxVzmZ8O6QcPLa+5vqoKqdjX9pKGPA=",
+        "height": "1569761",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Claim",
+          "args": [
+            "2"
+          ],
+          "send": ""
+        },
+        "marketId": "2"
+      },
+      {
+        "action": "Settle market 3",
+        "hash": "WIi3E3UW0DbRict3djB93435Fs5bMoL/bh2X4fTeUS4=",
+        "height": "1569764",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Settle",
+          "args": [
+            "3"
+          ],
+          "send": ""
+        },
+        "marketId": "3"
+      },
+      {
+        "action": "Claim market 3",
+        "hash": "i6UHCzlBpOpG57MuEiy6DWr6vbzq+bSWCKdAw6ITSy4=",
+        "height": "1569767",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Claim",
+          "args": [
+            "3"
+          ],
+          "send": ""
+        },
+        "marketId": "3"
+      },
+      {
+        "action": "Settle market 4",
+        "hash": "dmCwC30l57CJ2EPp/TJAIzZWG/KLtxjzQIHa04bp2bM=",
+        "height": "1569771",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Settle",
+          "args": [
+            "4"
+          ],
+          "send": ""
+        },
+        "marketId": "4"
+      },
+      {
+        "action": "Claim market 4",
+        "hash": "GhGEi9qompEvWSaDdrZYsOP86Tcr7UHJSRATt/hg5ls=",
+        "height": "1569775",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Claim",
+          "args": [
+            "4"
+          ],
+          "send": ""
+        },
+        "marketId": "4"
+      },
+      {
+        "action": "Settle market 5",
+        "hash": "6dKBubSF/A2UWDFlcUpzEyNxhRmIh++rLLjp4n2DbAA=",
+        "height": "1569780",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Settle",
+          "args": [
+            "5"
+          ],
+          "send": ""
+        },
+        "marketId": "5"
+      },
+      {
+        "action": "Claim market 5",
+        "hash": "zKKV5Yr71QIhYk4zXVom9xQqZYOTFaRzWNleZxAwKPA=",
+        "height": "1569783",
+        "call": {
+          "caller": "g1pymrz428hx9fwat04ahwxe9y9hlvetjw7y0p2t",
+          "func": "Claim",
+          "args": [
+            "5"
+          ],
+          "send": ""
+        },
+        "marketId": "5"
+      }
+    ],
+    "evidence": "deployment/verification-2026-12-02.json",
+    "note": "The full lifecycle ran here first, which is why the resolver kinds are proven rather than assumed."
+  },
+  "packageStatus": "live",
+  "packageEvidence": "deployment/live-release-2026-12-04.txt",
+  "localVerification": "passed: realm tests in the pinned Gno v1.8.0 harness",
+  "liveVerification": "passed: 5 published modules, 34 files, byte for byte",
+  "liveEvidence": "deployment/verification.json",
+  "parityEvidence": "deployment/source-parity-2026-12-06.txt",
+  "webDeployment": "https://vinalize.vercel.app",
+  "webDeploymentBuild": "https://vinalize-76o4bmaju-alpherxs-projects.vercel.app",
+  "webDeploymentStatus": "live: the copy-guarded board, the cutover realm, and the agent routes /agent, /agent.md, /llms.txt",
+  "webDeploymentEvidence": "deployment/hosted-build-2026-12-06.txt",
+  "provenAtHeight": "1630828",
+  "reverifiedAtHeight": "1674663"
+}

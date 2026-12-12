@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gnomcp": {
+      "command": "wsl",
+      "args": ["bash", "-lc", "\"$(go env GOPATH)/bin/gnomcp\""]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+# The hosted build needs web/ and nothing else. Everything below is chain source,
+# release evidence, or local scratch that would otherwise ride along on every deploy.
+/probe/
+/.probe/
+/.qoder/
+/.worktrees/
+/agent/
+/brand/
+/dependencies/
+/deployment/
+/docs/
+/examples/
+/p/
+/r/
+/relayer/
+/scripts/
+/tests/
+/gnowork.toml
+/*.md

@@ -1,0 +1,542 @@
+{
+  "note": "The judge-facing board. Questions come from the web composer in web/lib/questions.ts, and web/tests/seed-board.test.ts fails if the text stored here ever differs from what the create form produces. Close times are wall clock UTC; the signing script turns them into block heights at run time.",
+  "markets": [
+    {
+      "label": "btc-45k",
+      "creator": "testuser09",
+      "closeIso": "2026-12-07T12:00:00Z",
+      "draft": {
+        "kind": "price_above",
+        "symbol": "BTC",
+        "priceUsd": "45000",
+        "closeMs": 1796644800000
+      },
+      "chain": {
+        "kind": "price_above",
+        "target": "BTC",
+        "threshold": "4500000"
+      },
+      "question": "Will the Vinalize BTC feed price be at least $45,000 at settlement on or after Mon, 7 Dec 2026, 12:00 UTC? No price on record refunds."
+    },
+    {
+      "label": "btc-60k",
+      "creator": "testuser11",
+      "closeIso": "2026-12-20T12:00:00Z",
+      "draft": {
+        "kind": "price_above",
+        "symbol": "BTC",
+        "priceUsd": "60000",
+        "closeMs": 1797768000000
+      },
+      "chain": {
+        "kind": "price_above",
+        "target": "BTC",
+        "threshold": "6000000"
+      },
+      "question": "Will the Vinalize BTC feed price be at least $60,000 at settlement on or after Sun, 20 Dec 2026, 12:00 UTC? No price on record refunds."
+    },
+    {
+      "label": "eth-1450",
+      "creator": "testuser20",
+      "closeIso": "2026-12-07T12:00:00Z",
+      "draft": {
+        "kind": "price_above",
+        "symbol": "ETH",
+        "priceUsd": "1450",
+        "closeMs": 1796644800000
+      },
+      "chain": {
+        "kind": "price_above",
+        "target": "ETH",
+        "threshold": "145000"
+      },
+      "question": "Will the Vinalize ETH feed price be at least $1,450 at settlement on or after Mon, 7 Dec 2026, 12:00 UTC? No price on record refunds."
+    },
+    {
+      "label": "tot-ars-home",
+      "creator": "testuser01",
+      "closeIso": "2026-12-08T20:00:00Z",
+      "draft": {
+        "kind": "match_win",
+        "matchId": "epl-tot-ars-2026-12-06",
+        "closeMs": 1796760000000,
+        "leg": "home",
+        "kickoffMs": 1796574600000,
+        "names": {
+          "home": "Tottenham Hotspur FC",
+          "away": "Arsenal FC"
+        }
+      },
+      "chain": {
+        "kind": "match_win",
+        "target": "epl-tot-ars-2026-12-06:home",
+        "threshold": "0"
+      },
+      "question": "Will Tottenham Hotspur beat Arsenal in their Premier League match on 6 Dec 2026? A draw is NO; no result refunds."
+    },
+    {
+      "label": "tot-ars-draw",
+      "creator": "testuser01",
+      "closeIso": "2026-12-08T20:00:00Z",
+      "draft": {
+        "kind": "match_win",
+        "matchId": "epl-tot-ars-2026-12-06",
+        "closeMs": 1796760000000,
+        "leg": "draw",
+        "kickoffMs": 1796574600000,
+        "names": {
+          "home": "Tottenham Hotspur FC",
+          "away": "Arsenal FC"
+        }
+      },
+      "chain": {
+        "kind": "match_win",
+        "target": "epl-tot-ars-2026-12-06:draw",
+        "threshold": "0"
+      },
+      "question": "Will Tottenham Hotspur and Arsenal draw in their Premier League match on 6 Dec 2026? No result refunds."
+    },
+    {
+      "label": "tot-ars-away",
+      "creator": "testuser01",
+      "closeIso": "2026-12-08T20:00:00Z",
+      "draft": {
+        "kind": "match_win",
+        "matchId": "epl-tot-ars-2026-12-06",
+        "closeMs": 1796760000000,
+        "leg": "away",
+        "kickoffMs": 1796574600000,
+        "names": {
+          "home": "Tottenham Hotspur FC",
+          "away": "Arsenal FC"
+        }
+      },
+      "chain": {
+        "kind": "match_win",
+        "target": "epl-tot-ars-2026-12-06:away",
+        "threshold": "0"
+      },
+      "question": "Will Arsenal beat Tottenham Hotspur in their Premier League match on 6 Dec 2026? A draw is NO; no result refunds."
+    },
+    {
+      "label": "liv-lee-home",
+      "creator": "testuser06",
+      "closeIso": "2026-12-13T20:00:00Z",
+      "draft": {
+        "kind": "match_win",
+        "matchId": "epl-liv-lee-2026-12-12",
+        "closeMs": 1797192000000,
+        "leg": "home",
+        "kickoffMs": 1797087600000,
+        "names": {
+          "home": "Liverpool FC",
+          "away": "Leeds United FC"
+        }
+      },
+      "chain": {
+        "kind": "match_win",
+        "target": "epl-liv-lee-2026-12-12:home",
+        "threshold": "0"
+      },
+      "question": "Will Liverpool beat Leeds United in their Premier League match on 12 Dec 2026? A draw is NO; no result refunds."
+    },
+    {
+      "label": "liv-lee-draw",
+      "creator": "testuser06",
+      "closeIso": "2026-12-13T20:00:00Z",
+      "draft": {
+        "kind": "match_win",
+        "matchId": "epl-liv-lee-2026-12-12",
+        "closeMs": 1797192000000,
+        "leg": "draw",
+        "kickoffMs": 1797087600000,
+        "names": {
+          "home": "Liverpool FC",
+          "away": "Leeds United FC"
+        }
+      },
+      "chain": {
+        "kind": "match_win",
+        "target": "epl-liv-lee-2026-12-12:draw",
+        "threshold": "0"
+      },
+      "question": "Will Liverpool and Leeds United draw in their Premier League match on 12 Dec 2026? No result refunds."
+    },
+    {
+      "label": "liv-lee-away",
+      "creator": "testuser17",
+      "closeIso": "2026-12-13T20:00:00Z",
+      "draft": {
+        "kind": "match_win",
+        "matchId": "epl-liv-lee-2026-12-12",
+        "closeMs": 1797192000000,
+        "leg": "away",
+        "kickoffMs": 1797087600000,
+        "names": {
+          "home": "Liverpool FC",
+          "away": "Leeds United FC"
+        }
+      },
+      "chain": {
+        "kind": "match_win",
+        "target": "epl-liv-lee-2026-12-12:away",
+        "threshold": "0"
+      },
+      "question": "Will Leeds United beat Liverpool in their Premier League match on 12 Dec 2026? A draw is NO; no result refunds."
+    },
+    {
+      "label": "realm-counter",
+      "creator": "testuser01",
+      "closeIso": "2026-12-05T18:00:00Z",
+      "draft": {
+        "kind": "external_report",
+        "realmPath": "gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/resolver_counter",
+        "predicate": "yes if the counter hits the trigger",
+        "closeMs": 1796493600000
+      },
+      "chain": {
+        "kind": "external_report",
+        "target": "gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/resolver_counter",
+        "threshold": "0"
+      },
+      "question": "Will resolver_counter report yes if the counter hits the trigger at settlement on or after Sat, 5 Dec 2026, 18:00 UTC? A realm that never reports refunds."
+    },
+    {
+      "label": "balance-hold",
+      "creator": "testuser06",
+      "closeIso": "2026-12-10T18:00:00Z",
+      "draft": {
+        "kind": "balance",
+        "target": "g1tj0pplpvh7c9zp089qpkdax9pald3pkpd9yw3q",
+        "ownWallet": false,
+        "amount": "1",
+        "closeMs": 1796925600000
+      },
+      "chain": {
+        "kind": "balance",
+        "target": "g1tj0pplpvh7c9zp089qpkdax9pald3pkpd9yw3q",
+        "threshold": "1000000"
+      },
+      "question": "Will g1tj0pplpvh7c9zp089qpkdax9pald3pkpd9yw3q hold at least 1 GNOT in bank balance at settlement on or after Thu, 10 Dec 2026, 18:00 UTC?"
+    },
+    {
+      "label": "wrapped-balance",
+      "creator": "testuser10",
+      "closeIso": "2026-12-11T18:00:00Z",
+      "draft": {
+        "kind": "wrapped_balance",
+        "target": "g1nh3apjmh0728023au3cgmmlzlppqfzx862zjet",
+        "ownWallet": false,
+        "amount": "100",
+        "closeMs": 1797012000000
+      },
+      "chain": {
+        "kind": "wrapped_balance",
+        "target": "g1nh3apjmh0728023au3cgmmlzlppqfzx862zjet",
+        "threshold": "100"
+      },
+      "question": "Will g1nh3apjmh0728023au3cgmmlzlppqfzx862zjet hold at least 100 wugnot (0.0001 GNOT) at settlement on or after Fri, 11 Dec 2026, 18:00 UTC?"
+    },
+    {
+      "label": "wrapped-supply-floor",
+      "creator": "testuser11",
+      "closeIso": "2026-12-13T18:00:00Z",
+      "draft": {
+        "kind": "wrapped_supply",
+        "amount": "2000000000",
+        "closeMs": 1797184800000
+      },
+      "chain": {
+        "kind": "wrapped_supply",
+        "target": "",
+        "threshold": "2000000000"
+      },
+      "question": "Will total wrapped GNOT supply be at least 2,000,000,000 wugnot (2,000 GNOT) at settlement on or after Sun, 13 Dec 2026, 18:00 UTC?"
+    },
+    {
+      "label": "validators-60",
+      "creator": "testuser08",
+      "closeIso": "2026-12-16T18:00:00Z",
+      "draft": {
+        "kind": "valset_count",
+        "amount": "60",
+        "closeMs": 1797444000000
+      },
+      "chain": {
+        "kind": "valset_count",
+        "target": "",
+        "threshold": "60"
+      },
+      "question": "Will the active validator set have at least 60 members at settlement on or after Wed, 16 Dec 2026, 18:00 UTC?"
+    },
+    {
+      "label": "sol-50",
+      "creator": "testuser13",
+      "closeIso": "2026-12-17T18:00:00Z",
+      "draft": {
+        "kind": "price_above",
+        "symbol": "SOL",
+        "priceUsd": "50",
+        "closeMs": 1797530400000
+      },
+      "chain": {
+        "kind": "price_above",
+        "target": "SOL",
+        "threshold": "5000"
+      },
+      "question": "Will the Vinalize SOL feed price be at least $50 at settlement on or after Thu, 17 Dec 2026, 18:00 UTC? No price on record refunds."
+    },
+    {
+      "label": "xrp-050",
+      "creator": "testuser07",
+      "closeIso": "2026-12-18T18:00:00Z",
+      "draft": {
+        "kind": "price_above",
+        "symbol": "XRP",
+        "priceUsd": "0.50",
+        "closeMs": 1797616800000
+      },
+      "chain": {
+        "kind": "price_above",
+        "target": "XRP",
+        "threshold": "50"
+      },
+      "question": "Will the Vinalize XRP feed price be at least $0.50 at settlement on or after Fri, 18 Dec 2026, 18:00 UTC? No price on record refunds."
+    },
+    {
+      "label": "realm-counter-2",
+      "creator": "testuser17",
+      "closeIso": "2026-12-19T18:00:00Z",
+      "draft": {
+        "kind": "external_report",
+        "realmPath": "gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/resolver_counter",
+        "predicate": "yes if the counter hits the trigger",
+        "closeMs": 1797703200000
+      },
+      "chain": {
+        "kind": "external_report",
+        "target": "gno.land/r/g15m4r7j2udel0ayxnvg77e5gesqjvqs4rna8plc/resolver_counter",
+        "threshold": "0"
+      },
+      "question": "Will resolver_counter report yes if the counter hits the trigger at settlement on or after Sat, 19 Dec 2026, 18:00 UTC? A realm that never reports refunds."
+    }
+  ],
+  "bets": [
+    {
+      "market": "btc-45k",
+      "wallet": "testuser02",
+      "side": "true",
+      "amount": "200000"
+    },
+    {
+      "market": "btc-45k",
+      "wallet": "testuser07",
+      "side": "false",
+      "amount": "150000"
+    },
+    {
+      "market": "btc-45k",
+      "wallet": "testuser13",
+      "side": "false",
+      "amount": "120000"
+    },
+    {
+      "market": "btc-60k",
+      "wallet": "testuser08",
+      "side": "true",
+      "amount": "150000"
+    },
+    {
+      "market": "btc-60k",
+      "wallet": "testuser14",
+      "side": "false",
+      "amount": "250000"
+    },
+    {
+      "market": "eth-1450",
+      "wallet": "testuser12",
+      "side": "true",
+      "amount": "180000"
+    },
+    {
+      "market": "eth-1450",
+      "wallet": "testuser15",
+      "side": "false",
+      "amount": "200000"
+    },
+    {
+      "market": "tot-ars-home",
+      "wallet": "testuser04",
+      "side": "true",
+      "amount": "220000"
+    },
+    {
+      "market": "tot-ars-home",
+      "wallet": "testuser16",
+      "side": "false",
+      "amount": "180000"
+    },
+    {
+      "market": "tot-ars-draw",
+      "wallet": "testuser05",
+      "side": "true",
+      "amount": "120000"
+    },
+    {
+      "market": "tot-ars-draw",
+      "wallet": "testuser18",
+      "side": "false",
+      "amount": "200000"
+    },
+    {
+      "market": "tot-ars-away",
+      "wallet": "testuser19",
+      "side": "true",
+      "amount": "240000"
+    },
+    {
+      "market": "tot-ars-away",
+      "wallet": "testuser07",
+      "side": "false",
+      "amount": "160000"
+    },
+    {
+      "market": "tot-ars-away",
+      "wallet": "testuser02",
+      "side": "true",
+      "amount": "130000"
+    },
+    {
+      "market": "liv-lee-home",
+      "wallet": "testuser08",
+      "side": "true",
+      "amount": "200000"
+    },
+    {
+      "market": "liv-lee-home",
+      "wallet": "testuser13",
+      "side": "false",
+      "amount": "150000"
+    },
+    {
+      "market": "liv-lee-draw",
+      "wallet": "testuser14",
+      "side": "true",
+      "amount": "130000"
+    },
+    {
+      "market": "liv-lee-draw",
+      "wallet": "testuser15",
+      "side": "false",
+      "amount": "180000"
+    },
+    {
+      "market": "liv-lee-away",
+      "wallet": "testuser16",
+      "side": "true",
+      "amount": "160000"
+    },
+    {
+      "market": "liv-lee-away",
+      "wallet": "testuser19",
+      "side": "false",
+      "amount": "210000"
+    },
+    {
+      "market": "realm-counter",
+      "wallet": "testuser05",
+      "side": "true",
+      "amount": "200000"
+    },
+    {
+      "market": "realm-counter",
+      "wallet": "testuser18",
+      "side": "false",
+      "amount": "140000"
+    },
+    {
+      "market": "balance-hold",
+      "wallet": "testuser12",
+      "side": "true",
+      "amount": "150000"
+    },
+    {
+      "market": "balance-hold",
+      "wallet": "testuser14",
+      "side": "false",
+      "amount": "100000"
+    },
+    {
+      "market": "wrapped-balance",
+      "wallet": "testuser01",
+      "side": "true",
+      "amount": "150000"
+    },
+    {
+      "market": "wrapped-balance",
+      "wallet": "testuser15",
+      "side": "false",
+      "amount": "100000"
+    },
+    {
+      "market": "wrapped-supply-floor",
+      "wallet": "testuser12",
+      "side": "true",
+      "amount": "150000"
+    },
+    {
+      "market": "wrapped-supply-floor",
+      "wallet": "testuser18",
+      "side": "false",
+      "amount": "100000"
+    },
+    {
+      "market": "validators-60",
+      "wallet": "testuser02",
+      "side": "true",
+      "amount": "100000"
+    },
+    {
+      "market": "validators-60",
+      "wallet": "testuser13",
+      "side": "false",
+      "amount": "100000"
+    },
+    {
+      "market": "sol-50",
+      "wallet": "testuser07",
+      "side": "true",
+      "amount": "100000"
+    },
+    {
+      "market": "sol-50",
+      "wallet": "testuser17",
+      "side": "false",
+      "amount": "100000"
+    },
+    {
+      "market": "xrp-050",
+      "wallet": "testuser05",
+      "side": "true",
+      "amount": "100000"
+    },
+    {
+      "market": "xrp-050",
+      "wallet": "testuser09",
+      "side": "false",
+      "amount": "100000"
+    },
+    {
+      "market": "realm-counter-2",
+      "wallet": "testuser08",
+      "side": "true",
+      "amount": "100000"
+    },
+    {
+      "market": "realm-counter-2",
+      "wallet": "testuser10",
+      "side": "false",
+      "amount": "100000"
+    }
+  ]
+}
