@@ -23,6 +23,9 @@ Vinalize stores each market's settlement rule on chain at creation and evaluates
 ## Demo
 
 - **Live app**: [vinalize.vercel.app](https://vinalize.vercel.app)
+- **Any realm guide**: [vinalize.vercel.app/any-realm](https://vinalize.vercel.app/any-realm)
+- **Portfolio history**: [vinalize.vercel.app/portfolio](https://vinalize.vercel.app/portfolio)
+- **Blog**: [vinalize.vercel.app/blog](https://vinalize.vercel.app/blog), an on-chain blog realm with likes, comments and reposts
 - **Agent entry points**: `/agent` for the paste prompt, `/agent.md` for the realm card, `/llms.txt` for the site index
 - **Evidence**: 62 transactions settled 12 live markets across all ten resolver kinds. `node scripts/verify-deployment.mjs` refetches all 67 receipts by hash, compares the 34 published files byte for byte against this repo, and re-reads the settled markets through the realm views. Green at heights 1630828 and 1674663. Output: `deployment/verification.json`.
 
